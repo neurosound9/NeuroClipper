@@ -14,11 +14,6 @@ A clean clipper (VST3) that does not color the sound more than it has to. Part o
 - **Meters** before and after: peak with hold, LUFS short-term and integrated (ITU-R BS.1770 / EBU R128), and a 12-second waveform that shows exactly where the clipper cuts.
 - Resizable window. There is also a small hidden surprise at the maximum input gain.
 
-## Download
-
-Get the latest build from the [Releases](../../releases) page: `NeuroClipper-VST3-win64-v0.1.0.zip`.
-Unzip it and copy `NeuroClipper.vst3` to `C:\Program Files\Common Files\VST3\` (administrator rights needed), then rescan plugins in your DAW.
-
 ## Status
 
 - Windows 64-bit, VST3 only. Version 0.1.0 is an early release.
